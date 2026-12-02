@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple">#4B1D6E</color>
+    <color name="gold">#D4A017</color>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/purple</item>
+        <item name="android:navigationBarColor">@color/purple</item>
+        <item name="android:windowBackground">@color/purple</item>
+        <item name="android:colorAccent">@color/gold</item>
+    </style>
+</resources>

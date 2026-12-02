@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- شباك جرار بضلفتين: إطار ذهبي وزجاج فاتح -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#D4A017" android:pathData="M30,34h48v40h-48z" />
+    <path android:fillColor="#DFEAF8" android:pathData="M34,38h19v32h-19z" />
+    <path android:fillColor="#C9DAF2" android:pathData="M55,38h19v32h-19z" />
+    <path android:fillColor="#4B1D6E" android:pathData="M53,38h2v32h-2z" />
+    <path android:fillColor="#B0174A" android:pathData="M38,53h11v2h-11z M59,53h11v2h-11z" />
+</vector>
